@@ -1,0 +1,80 @@
+<!<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>💖 Happy Girlfriend Day 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #ffccff, #ffe6f0);
+      font-family: 'Pacifico', cursive;
+      text-align: center;
+      color: #cc0066;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    h1 {
+      font-size: 3em;
+      margin-bottom: 0.2em;
+    }
+
+    p {
+      font-size: 1.5em;
+      margin: 0.3em;
+    }
+
+    .button {
+      margin-top: 2em;
+      padding: 15px 30px;
+      background-color: #ff66b2;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      font-size: 1em;
+      font-family: 'Roboto', sans-serif;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .button:hover {
+      background-color: #e60073;
+    }
+
+    .hidden-message {
+      display: none;
+      margin-top: 2em;
+      font-size: 1.3em;
+      font-family: 'Roboto', sans-serif;
+      background-color: #fff0f5;
+      padding: 1em 2em;
+      border-radius: 20px;
+      border: 2px dashed #cc0066;
+    }
+  </style>
+</head>
+<body>
+  <h1>💖 Happy Girlfriend Day 💖</h1>
+  <p>To my love, Lydia 💕</p>
+  <p>You're the most special part of my life!</p>
+  <p>I feel lucky every day to have you by my side 💫</p>
+
+  <button class="button" onclick="showMessage()">💌 Tap to Reveal a Message</button>
+
+  <div id="secretMessage" class="hidden-message">
+    You're not just my love, you're my everything. 💖 Forever yours, always.
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById('secretMessage').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
